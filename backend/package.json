@@ -9,6 +9,8 @@
     "dev": "nodemon server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+
+  "type": "module",
   "keywords": ["ecommerce", "api", "nodejs"],
   "author": "",
   "license": "ISC",
